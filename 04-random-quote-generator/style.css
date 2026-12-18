@@ -1,0 +1,45 @@
+
+
+    body{
+        overflow: hidden;
+    }
+    .parent{
+        height: 100svh;
+        width: 100%;
+        background-image: url("./background.webp");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .child{
+        /* background-color: aliceblue; */
+        height: 30%;
+        width: 50%;
+    }
+    #quote1{
+        font-size: 28px;
+        color: green;
+        margin-top: 10%;
+       
+    }
+    #author1{
+        font-size: 18px;
+        color: blue;
+        float: right;
+        text-align: center;
+    }
+    .btn{
+        background-color: white;
+        padding-left: 2%;
+        padding-right: 2%;
+        padding-top: 1%;
+        padding-bottom: 1%;
+        border-radius: 50px;
+        border: none;
+        margin-bottom: 6%; 
+    }
+    
+    

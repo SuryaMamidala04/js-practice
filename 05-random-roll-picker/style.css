@@ -1,0 +1,49 @@
+  #parent{
+        height: 540px;
+        width: 99.3%;
+        background-color: skyblue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border: 5px solid rgb(52, 52, 255);
+        
+    }
+    .div1
+    {
+        height: 100px;
+        width: 100%;
+        background-color: rgb(52, 52, 255);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: xx-large;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .child{
+        height: 10%;
+        width: 10%;
+        background-color: aliceblue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: skyblue;
+        font-size: large;
+    }
+    .btn{
+        padding: 10px;
+        font-size: large;
+        border-radius: 50px;
+        border: none;
+        background-color: antiquewhite;
+    }
+    .btn1{
+        margin-top: 2%; 
+        padding: 10px; 
+        font-size: large;
+        border-radius: 50px;
+        border: none;
+        background-color: antiquewhite;
+       
+    }
