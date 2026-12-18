@@ -1,0 +1,37 @@
+   body {
+  font-family: system-ui, sans-serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #f5f6f8;
+}
+
+.card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  width: 340px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.rules {
+  padding-left: 20px;
+  color: #666;
+}
+
+.rules li.valid {
+  color: #15803d;
+  font-weight: 600;
+}
