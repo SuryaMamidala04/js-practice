@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+    <title>11 - Debounced Search</title>
+</head>
+<body>
+    <main class="card">
+        <header class="card-header">
+            <h1>Debounced Search</h1>
+            <p class="subtitle">Filter items after a pause in typing, with delegated click handling.</p>
+        </header>
+
+        <div class="controls">
+            <div class="search-row">
+                <input
+                    id="search-input"
+                    type="search"
+                    placeholder="Search topics (e.g., closure, promise, grid)..."
+                    autocomplete="off"
+                >
+                <button id="clear-btn" type="button">Clear</button>
+            </div>
+
+            <div id="category-bar" class="chips" role="group" aria-label="Categories">
+                <button type="button" class="chip is-active" data-category="all">All</button>
+                <button type="button" class="chip" data-category="js">JavaScript</button>
+                <button type="button" class="chip" data-category="dom">DOM</button>
+                <button type="button" class="chip" data-category="backend">Backend</button>
+            </div>
+        </div>
+
+        <div class="meta">
+            <span id="status-text">Showing all items</span>
+            <span id="count-text">0 results</span>
+        </div>
+
+        <ul id="results-list" class="results"></ul>
+    </main>
+</body>
+</html>
