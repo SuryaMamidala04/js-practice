@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS Practice — Launcher</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside id="sidebar" class="sidebar" aria-label="Practice tasks">
+      <div class="sidebar-header">
+        <div>
+          <h1>JS Practice</h1>
+          <p class="muted">Drills 01–11</p>
+        </div>
+        <button id="close-menu" class="icon-btn mobile-only" type="button" aria-label="Close menu">✕</button>
+      </div>
+
+      <nav id="task-list" class="task-list" aria-label="Task list"></nav>
+    </aside>
+
+    <div id="backdrop" class="backdrop" hidden></div>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="open-menu" class="icon-btn mobile-only" type="button" aria-label="Open menu">☰</button>
+          <div class="topbar-meta">
+            <h2 id="active-title">Loading...</h2>
+            <p id="active-path" class="muted"></p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a id="open-tab" class="action-link" href="#" target="_blank" rel="noopener noreferrer">
+            Open in tab ↗
+          </a>
+        </div>
+      </header>
+
+      <div class="frame-wrap">
+        <iframe
+          id="viewer"
+          src="about:blank"
+          title="Selected JS practice task"
+        ></iframe>
+      </div>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
