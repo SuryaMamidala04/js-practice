@@ -16,6 +16,7 @@ Personal JavaScript, DOM, and CSS practice log.
 | 08 | `08-password-checker/` | Regex Validation & Input Events |
 | 09 | `09-todo-list/` | CRUD Lists & State Rendering |
 | 10 | `10-student-form/` | Form Handling, Dynamic Table & `localStorage` |
+| 11 | `11-debounced-search/` | Debounced Input, Event Delegation & List Filtering |
 
 ## Tech & Patterns Used
 - HTML5, CSS3, Vanilla JavaScript
