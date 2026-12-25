@@ -2,6 +2,8 @@
 
 Personal JavaScript, DOM, and CSS practice log.
 
+**Live Demo:** https://js-practice-4umxqoyws-surya-135f.vercel.app/
+
 ## Drills
 
 | # | Folder | Concept |
